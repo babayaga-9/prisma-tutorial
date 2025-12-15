@@ -57,3 +57,5 @@ async function getUser(username: string) {
     console.log(err);
   }
 }
+
+// prisma basic crud
